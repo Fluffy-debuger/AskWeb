@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "AskWeb",
+  "version": "1.0",
+  "description": "AskWeb is a smart browser assistant that lets you have a real-time conversation with any website you are visiting. Instead of scrolling through long articles or hunting through messy tables to find a specific detail, you can simply ask the page a question, and it answers you instantly.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+
+  "host_permissions": [
+  "https://askweb-api.onrender.com/*"
+],
+  
+  "action": {
+    "default_popup": "index.html"
+    
+  },
+
+  "icons": {
+  "16": "icons/image.png",
+  "48": "icons/image.png",
+  "128": "icons/image.png"
+}
+}
